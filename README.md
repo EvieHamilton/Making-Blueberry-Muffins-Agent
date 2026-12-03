@@ -83,8 +83,6 @@ The first five-muffin trial with the final skill still skipped the scaler. The a
 
 ### Peer testing (12/2)
 
-December 2 peer-testing notes were unavailable for this report. The December 3 Desktop run is documented separately as an end-to-end check.
-
 ## 7. Variability and safety
 
 The recipe is standardized to a regular muffin well. A request for 18 muffins changes ingredient quantities and pan capacity while leaving the oven setting and first doneness check the same. A count of five illustrates why fractions matter. Two eggs become five sixths of an egg, which a person can measure by weighing a beaten egg and using the stated proportion. A request for a few more muffins does not establish a yield. The agent asks for a count before doing arithmetic. An allergy concern calls for human confirmation of the ingredient and equipment. The agent has no observation of labels, surfaces, or the kitchen.
