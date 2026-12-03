@@ -1,0 +1,5 @@
+name: blueberry-muffin-scaler
+version: "1.0.0"
+description: Scale the blueberry muffin recipe to a requested yield.
+provides_tools:
+  - scale_blueberry_muffins

@@ -1,0 +1,99 @@
+{
+  "harness": "Hermes Desktop",
+  "date": "2026-12-03",
+  "model": "qwen3.5:4b",
+  "prompt": "How do I make 18 blueberry muffins?",
+  "steps": [
+    {
+      "call": "skill_view",
+      "arguments": {
+        "name": "blueberry-muffins"
+      }
+    },
+    {
+      "tool": "skill_view",
+      "loaded": true
+    },
+    {
+      "call": "tool_call",
+      "arguments": {
+        "calls": "[{\"arguments\": {\"target_yield\": 18}, \"name\": \"scale_blueberry_muffins\"}, \"name\": \"blueberry-muffins\"}]"
+      }
+    },
+    {
+      "tool": "tool_call",
+      "result": {
+        "error": "tool_call 'calls' is not valid JSON: Expecting ',' delimiter: line 1 column 80 (char 79)"
+      }
+    },
+    {
+      "call": "tool_call",
+      "arguments": {
+        "calls": [
+          {
+            "arguments": {
+              "target_yield": 18
+            },
+            "name": "scale_blueberry_muffins"
+          }
+        ]
+      }
+    },
+    {
+      "tool": "scale_blueberry_muffins",
+      "result": {
+        "base_yield": 12,
+        "target_yield": 18,
+        "scale_factor": "3/2",
+        "ingredients": [
+          {
+            "ingredient": "all-purpose flour",
+            "amount": "375",
+            "unit": "g"
+          },
+          {
+            "ingredient": "baking powder",
+            "amount": "3",
+            "unit": "tsp"
+          },
+          {
+            "ingredient": "fine salt",
+            "amount": "3/4",
+            "unit": "tsp"
+          },
+          {
+            "ingredient": "large eggs",
+            "amount": "3",
+            "unit": "count"
+          },
+          {
+            "ingredient": "milk",
+            "amount": "270",
+            "unit": "g"
+          },
+          {
+            "ingredient": "granulated sugar",
+            "amount": "225",
+            "unit": "g"
+          },
+          {
+            "ingredient": "unsalted butter",
+            "amount": "169 1/2",
+            "unit": "g"
+          },
+          {
+            "ingredient": "vanilla extract",
+            "amount": "3",
+            "unit": "tsp"
+          },
+          {
+            "ingredient": "blueberries, fresh or frozen",
+            "amount": "337 1/2",
+            "unit": "g"
+          }
+        ]
+      }
+    }
+  ],
+  "answer": "**18 blueberry muffins recipe**\n\n**Yield:** 18 muffins (scale factor: 1.5x)\n\n| Ingredient | Amount |\n| --- | --- |\n| all-purpose flour | 375 g |\n| baking powder | 3 tsp |\n| fine salt | 3/4 tsp |\n| large eggs | 3 count |\n| milk | 270 g |\n| granulated sugar | 225 g |\n| unsalted butter | 169½ g (melted and cooled) |\n| vanilla extract | 3 tsp |\n| blueberries, fresh or frozen | 337½ g |\n\n**Method:**\n1. Heat oven to 375°F (190°C). Line/grease muffin tin wells.\n2. Whisk flour, baking powder, salt in one bowl. In second bowl, whisk eggs, milk, sugar, melted butter, vanilla.\n3. Fold wet into dry until few flour streaks remain. Gently fold in blueberries.\n4. Divide batter evenly, fill wells ¾ full. For 18 muffins, use two pans and work in batches.\n5. Bake 18–22 minutes (check for springback; toothpick clean with crumbs). Cool 5 minutes in pan, then rack."
+}

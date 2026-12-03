@@ -1,0 +1,15 @@
+model:
+  default: bae554-blueberry-muffins
+  provider: custom
+  base_url: http://127.0.0.1:11434/v1
+  context_length: 65536
+  ollama_num_ctx: 65536
+plugins:
+  enabled:
+    - blueberry-muffin-scaler
+skills:
+  write_approval: true
+  inline_shell: false
+tools:
+  tool_search:
+    enabled: "off"

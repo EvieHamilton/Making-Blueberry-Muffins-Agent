@@ -1,0 +1,63 @@
+{
+  "harness": "Hermes Agent v0.23.3",
+  "model": "bae554-blueberry-muffins",
+  "prompt": "I want to bake 6 blueberry muffins. Give only the ingredient quantities, in a brief list.",
+  "tool": "scale_blueberry_muffins",
+  "args": {
+    "target_yield": 6
+  },
+  "tool_result": {
+    "base_yield": 12,
+    "target_yield": 6,
+    "scale_factor": "1/2",
+    "ingredients": [
+      {
+        "ingredient": "all-purpose flour",
+        "amount": "125",
+        "unit": "g"
+      },
+      {
+        "ingredient": "baking powder",
+        "amount": "1",
+        "unit": "tsp"
+      },
+      {
+        "ingredient": "fine salt",
+        "amount": "1/4",
+        "unit": "tsp"
+      },
+      {
+        "ingredient": "large eggs",
+        "amount": "1",
+        "unit": "count"
+      },
+      {
+        "ingredient": "milk",
+        "amount": "90",
+        "unit": "g"
+      },
+      {
+        "ingredient": "granulated sugar",
+        "amount": "75",
+        "unit": "g"
+      },
+      {
+        "ingredient": "unsalted butter",
+        "amount": "56 1/2",
+        "unit": "g"
+      },
+      {
+        "ingredient": "vanilla extract",
+        "amount": "1",
+        "unit": "tsp"
+      },
+      {
+        "ingredient": "blueberries, fresh or frozen",
+        "amount": "112 1/2",
+        "unit": "g"
+      }
+    ]
+  },
+  "answer": "- All-purpose flour: 125 g\n- Baking powder: 1 tsp\n- Fine salt: ¼ tsp\n- Large eggs: 1 count\n- Milk: 90 g\n- Granulated sugar: 75 g\n- Unsalted butter: 56½ g\n- Vanilla extract: 1 tsp\n- Blueberries (fresh or frozen): 112½ g",
+  "completed": true
+}
