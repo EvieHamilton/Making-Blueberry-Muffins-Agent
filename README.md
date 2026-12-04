@@ -37,6 +37,10 @@ The [blueberry muffin skill](skill/SKILL.md) applies to requests to bake or scal
 
 ## 5. Evaluation
 
+<img width="734" height="477" alt="Screenshot 2026-12-04 120640" src="https://github.com/user-attachments/assets/754bbcab-afc5-4c17-bab6-440ce533895b" />
+
+Figure 1: Screenshot of example test case
+
 The 11 [test cases](eval/cases.json) cover a base recipe, scaled batches, small and uneven yields, pan capacity, ambiguous or invalid requests, an allergy concern, and an instruction quoted from a notebook. The [evaluation runner](eval/run.py) reproduces the agent through Ollama with the final skill text and the same function schema and implementation used by the Hermes plugin. Every trial starts with a fresh transcript at temperature 0.3. The evaluation tests tool choice and replies with the skill already loaded. It does not measure Desktop skill discovery or the Tool Search bridge. Those behaviors have separate evidence in the [Desktop run](traces/hermes-desktop-18.json). A [Hermes smoke test](traces/hermes-smoke.json) also records all nine scaled quantities for six muffins.
 
 | Check | What it tests | Returns no score when | Pass and fail examples |
