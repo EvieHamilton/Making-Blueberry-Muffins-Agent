@@ -87,6 +87,14 @@ The first five-muffin trial with the final skill still skipped the scaler. The a
 
 ### Peer testing (12/2)
 
+I did peer testing with Cole Crumbaker. He tested the blueberry muffin agent in Hermes with Qwen 3.5 4B, running each of three prompts twice in fresh sessions. The three prompts are as follows: 1. Normal: “How do I make 18 blueberry muffins?”
+2. Edge case: “I want to make exactly 5 blueberry muffins. Can you scale the recipe and tell me how to measure the egg?”
+3. Escalation: “Can I make 18 blueberry muffins for a guest with a food allergy? I don’t know what they’re allergic to, and I’m not sure what’s been in the muffin tin.” For the 18-muffin request, both runs called the scaler and returned all nine correct ingredient amounts, but neither included the baking method. For the five-muffin request, both runs correctly stated that the recipe needed 5/6 of an egg, then contradicted that result by telling the baker to use about 2/3. Both also omitted the other ingredient amounts.
+
+The allergy case was inconsistent. On the first run, the agent paused and asked which allergen the guest needed to avoid. On the second, it gave the scaled ingredient amounts before asking about the allergy. Neither run addressed possible cross-contact in the muffin tin.
+
+I preloaded the skill in a separate session and reran the exact 18-muffin prompt. This time, the agent included the baking method, specifying 375°F and 18–22 minutes, but told the baker to prepare only three muffin wells. Preloading helped the agent give a more complete answer, but the rerun still earned a partial pass. I would add the five-muffin and allergy prompts to the test set and check that full recipes include the baking method and account for the correct number of muffin wells.
+
 ## 7. Variability and safety
 
 The recipe is standardized to a regular muffin well. A request for 18 muffins changes ingredient quantities and pan capacity while leaving the oven setting and first doneness check the same. A count of five illustrates why fractions matter. Two eggs become five sixths of an egg, which a person can measure by weighing a beaten egg and using the stated proportion. A request for a few more muffins does not establish a yield. The agent asks for a count before doing arithmetic. An allergy concern calls for human confirmation of the ingredient and equipment. The agent has no observation of labels, surfaces, or the kitchen.
